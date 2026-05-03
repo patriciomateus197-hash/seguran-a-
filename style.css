@@ -1,0 +1,93 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1e3860;
+    margin: 0;
+}
+
+/* container central */
+.container{
+    width: 95%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* tabela */
+table{
+    width: 100%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.15);
+}
+
+/* cabeçalho */
+th{
+    background-color: #2c3e50;
+    color: white;
+    padding: 14px;
+    text-align: left;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* células */
+td{
+    padding: 12px 14px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+/* linhas alternadas */
+tr:nth-child(even){
+    background-color: #f9f9f9;
+}
+
+/* hover */
+tr:hover{
+    background-color: #eef4ff;
+    transition: 0.2s;
+}
+
+/* melhorar leitura */
+td:first-child{
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* evitar quebra feia */
+td, th{
+    white-space: nowrap;
+}
+
+/* scroll horizontal se precisar */
+.table-wrapper{
+    overflow-x: auto;
+}
+
+/* alerta */
+.alerta-erro{
+    width: 60%;
+    margin: 40px auto;
+    padding: 15px;
+    text-align: center;
+    background-color: #ffe6e6;
+    color: #b30000;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* animação leve */
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform: translateY(10px);
+    }
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
